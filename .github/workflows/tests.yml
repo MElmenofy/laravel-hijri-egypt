@@ -66,6 +66,13 @@ jobs:
         run: |
           composer require "illuminate/support:${{ matrix.laravel }}" "illuminate/contracts:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --no-interaction --no-update
 
+      # The Laravel 10 and 11 lines carry advisories against the framework
+      # releases themselves, and Composer 2.9+ refuses to install them by
+      # default. This package does not pin any of that code; the matrix only
+      # needs those framework versions to prove compatibility.
+      - name: Let Composer install the older framework lines
+        run: composer config policy.advisories.block false
+
       - name: Install dependencies
         run: composer update --prefer-dist --no-interaction --no-progress
 
@@ -85,6 +92,9 @@ jobs:
           php-version: '8.2'
           extensions: mbstring, dom, xml, xmlwriter, tokenizer, ctype, json
           coverage: none
+
+      - name: Let Composer install the oldest supported framework versions
+        run: composer config policy.advisories.block false
 
       - name: Install the lowest supported dependency versions
         run: composer update --prefer-lowest --prefer-stable --prefer-dist --no-interaction --no-progress

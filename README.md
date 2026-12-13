@@ -17,7 +17,7 @@ Hijri::toGregorian('1447-12-10')->format('Y-m-d'); // "2026-05-27"
 - **Both directions**, with an immutable `HijriDate` value object, formatting tokens, Arabic month and weekday names, and day arithmetic.
 - **Egyptian public holidays**: fixed anniversaries, the Islamic holidays computed from the Umm al-Qura calendar, and Sham El Nessim from the Coptic Easter date.
 - **Laravel integration**: facade, config file, Blade directives, a validation rule and a string validation rule.
-- **Tested**: 234 tests, including every one of the 51,383 supported days converted and converted back, and a fixture of reference dates from ICU.
+- **Tested**: 235 tests, including every one of the 51,383 supported days converted and converted back, and a fixture of reference dates from ICU.
 
 ## Requirements
 

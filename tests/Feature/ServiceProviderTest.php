@@ -114,6 +114,15 @@ class ServiceProviderTest extends TestCase
 
     public function test_the_rule_speaks_arabic_when_the_locale_is_arabic(): void
     {
+        $this->app->setLocale('ar');
+
+        $message = Validator::make(['d' => 'nope'], ['d' => [new HijriDate()]])->errors()->first('d');
+
+        $this->assertStringContainsString('تاريخًا هجريًا', $message);
+    }
+
+    public function test_the_string_rule_message_follows_the_locale_at_validation_time(): void
+    {
         $this->requiresMbSplit();
 
         $this->app->setLocale('ar');

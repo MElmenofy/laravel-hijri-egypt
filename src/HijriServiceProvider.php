@@ -70,6 +70,10 @@ class HijriServiceProvider extends ServiceProvider
 
     /**
      * The string rule "hijri_date", alongside the HijriDate rule object.
+     *
+     * The message is resolved by a replacer rather than passed to extend(), so
+     * it follows the application locale at validation time instead of the
+     * locale that happened to be active when the provider booted.
      */
     private function registerValidator(): void
     {
@@ -85,7 +89,11 @@ class HijriServiceProvider extends ServiceProvider
             } catch (Throwable) {
                 return false;
             }
-        }, trans('hijri-egypt::validation.hijri_date'));
+        }, 'The :attribute field must be a valid Hijri date (YYYY-MM-DD).');
+
+        Validator::replacer('hijri_date', static function (string $message): string {
+            return trans('hijri-egypt::validation.hijri_date');
+        });
     }
 
     private function registerPublishing(): void
