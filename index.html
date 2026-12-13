@@ -42,6 +42,7 @@
   .en table th, .en table td { text-align:left; }
   footer { margin-top:40px; color:var(--dim); font-size:13px; }
   @media (max-width:560px) { pre { font-size:12.5px; } table { font-size:13.5px; } th, td { padding:7px 8px; } }
+  @media (max-width:640px) { pre.console { white-space:pre-wrap; overflow-wrap:anywhere; font-size:11px; line-height:1.5; } }
 </style>
 </head>
 <body>
@@ -140,7 +141,7 @@ app(EgyptianHolidays::class)-&gt;next(&#x27;2026-12-13&#x27;);        // 2027-01
 
 <section>
   <h2><span class="num">٦</span>المخرجات كما طُبعت فعلًا</h2>
-  <pre><code>Gregorian -&gt; Hijri
+  <pre class="console"><code>Gregorian -&gt; Hijri
 ----------------------------------------------------------
 2026-12-13  -&gt;  4 Rajab 1448           1448-07-04   (today)
 2026-02-18  -&gt;  1 Ramadan 1447         1447-09-01
@@ -266,7 +267,7 @@ app(EgyptianHolidays::class)-&gt;next(&#x27;2026-12-13&#x27;);        // 2027-01
   <p class="dim" style="margin-top:10px">These are the statutory dates: fixed anniversaries, the Umm al-Qura dates of the Islamic holidays, and Sham El Nessim from the Coptic Easter. The days actually taken off can be moved to the nearest Thursday or stretched over a weekend, and can be pinned in the <span class="mono">overrides</span> config key.</p>
 
   <h2><span class="num">6</span>The console output, as printed</h2>
-  <pre><code>Gregorian -&gt; Hijri
+  <pre class="console"><code>Gregorian -&gt; Hijri
 ----------------------------------------------------------
 2026-12-13  -&gt;  4 Rajab 1448           1448-07-04   (today)
 2026-02-18  -&gt;  1 Ramadan 1447         1447-09-01
