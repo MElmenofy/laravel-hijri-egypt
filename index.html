@@ -87,7 +87,9 @@
 <section>
   <h2><span class="num">٢</span>التثبيت</h2>
   <div class="cmd"><pre><code>composer require elmenofy/laravel-hijri-egypt</code></pre></div>
-  <p class="dim" style="margin-top:10px">يُسجَّل الـ service provider والـ alias <span class="mono">Hijri</span> تلقائيًا (package discovery). لنشر ملف الإعدادات: <span class="mono">php artisan vendor:publish --tag=hijri-egypt-config</span></p>
+  <p class="dim" style="margin-top:10px">يُسجَّل الـ service provider والـ alias <span class="mono">Hijri</span> تلقائيًا (package discovery). ولنشر ملف الإعدادات والترجمات:</p>
+  <div class="cmd" style="margin-top:8px"><pre><code>php artisan vendor:publish --tag=hijri-egypt-config
+php artisan vendor:publish --tag=hijri-egypt-lang</code></pre></div>
 </section>
 
 <section>
@@ -219,7 +221,9 @@ Next holiday after today: 2027-01-07  Coptic Christmas Day</code></pre>
 
   <h2><span class="num">2</span>Install</h2>
   <div class="cmd"><pre><code>composer require elmenofy/laravel-hijri-egypt</code></pre></div>
-  <p class="dim" style="margin-top:10px">The service provider and the <span class="mono">Hijri</span> alias are discovered automatically. Publish the config with <span class="mono">php artisan vendor:publish --tag=hijri-egypt-config</span></p>
+  <p class="dim" style="margin-top:10px">The service provider and the <span class="mono">Hijri</span> alias are discovered automatically. To publish the config and the translations:</p>
+  <div class="cmd" style="margin-top:8px"><pre><code>php artisan vendor:publish --tag=hijri-egypt-config
+php artisan vendor:publish --tag=hijri-egypt-lang</code></pre></div>
 
   <h2><span class="num">3</span>Usage</h2>
   <pre><code>use Elmenofy\HijriEgypt\EgyptianHolidays;
