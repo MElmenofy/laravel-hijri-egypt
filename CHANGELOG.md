@@ -4,6 +4,16 @@ All notable changes to `laravel-hijri-egypt` are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-13
+
+### Added
+
+- Laravel 13 support: the illuminate constraints now accept `^13.0` and the CI matrix runs PHP 8.3 and 8.4 against Laravel 13 with Testbench 11.
+
+### Changed
+
+- `phpunit/phpunit` in `require-dev` now allows `^12.0`.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added

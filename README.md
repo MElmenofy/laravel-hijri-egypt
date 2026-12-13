@@ -22,7 +22,7 @@ Hijri::toGregorian('1447-12-10')->format('Y-m-d'); // "2026-05-27"
 ## Requirements
 
 - PHP 8.1 or newer
-- Laravel 10, 11 or 12 (the package also works outside Laravel: the converter and the holiday calculator are plain classes)
+- Laravel 10, 11, 12 or 13 (the package also works outside Laravel: the converter and the holiday calculator are plain classes)
 
 ## Installation
 
@@ -234,7 +234,7 @@ vendor/bin/phpunit
 
 The suite covers the Gregorian day arithmetic, the full 1356-1500 table (month lengths, year lengths, continuity, every supported day converted and converted back), 158 reference conversions from ICU, the Hijri value object, the holiday calculator for 2026 and 2027, the Orthodox Easter dates from 2021 to 2030, and the Laravel integration (facade, config, Blade, validation, publishing).
 
-GitHub Actions runs the suite on PHP 8.1 to 8.4 against Laravel 10, 11 and 12, plus a lowest-dependencies job.
+GitHub Actions runs the suite on PHP 8.1 to 8.4 against Laravel 10, 11, 12 and 13, plus a lowest-dependencies job.
 
 ## Credits
 
